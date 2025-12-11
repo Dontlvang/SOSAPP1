@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name" translatable="false">SOSAPP</string>
+    <string name="sos_button_text" translatable="false">SOS</string>
+</resources>
